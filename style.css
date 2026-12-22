@@ -1,0 +1,31 @@
+.st-vault-ext-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 6px 2px;
+}
+
+.st-vault-ext-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.st-vault-ext-row input[type="text"],
+.st-vault-ext-row input[type="number"] {
+  flex: 1;
+  min-width: 90px;
+}
+
+.st-vault-btn-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.st-vault-status-line {
+  font-size: 12px;
+  opacity: 0.82;
+}
